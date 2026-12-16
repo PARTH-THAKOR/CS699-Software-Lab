@@ -14,69 +14,54 @@ The lab covers Linux and shell scripting, Git, Python text processing and web
 scraping, spreadsheets, data analysis and visualization, Flask, ORM, LaTeX,
 and agentic AI.
 
-## Assignments
+## Lectures
 
-| Assignment | Topic | Folder |
-| --- | --- | --- |
-| 1 | Personal homepage using HTML and CSS | [Homepage](Assignments/01-Homepage/) |
-| 2 | Shell scripting | [Shell scripting](Assignments/02-Shell-Scripting/) |
-| 3 | Git | [Git](Assignments/03-Git/) |
-| 4 | Sed and Python | [Sed and Python](Assignments/04-Sed-and-Python/) |
-| 5 | Web scraping | [Web scraping](Assignments/05-Web-Scraping/) |
-| 6 | Air quality data analysis | [Data analysis](Assignments/06-Data-Analysis/) |
+| Lecture | Topic | Materials | In-Class | Assignment |
+| --- | --- | --- | --- | --- |
+| L1 | [Linux command line and personal homepage](L1-Linux-Command-Line/) | [Materials](L1-Linux-Command-Line/Materials/) | - | [Assignment](L1-Linux-Command-Line/Assignment/) |
+| L2 | [Shell scripting](L2-Shell-Scripting/) | [Materials](L2-Shell-Scripting/Materials/) | [In-Class](L2-Shell-Scripting/In-Class/) | [Assignment](L2-Shell-Scripting/Assignment/) |
+| L3 | [Git](L3-Git/) | [Materials](L3-Git/Materials/) | - | [Assignment](L3-Git/Assignment/) |
+| L4 | [Text processing, Sed, and Python](L4-Text-Processing-and-Python/) | [Materials](L4-Text-Processing-and-Python/Materials/) | - | [Assignment](L4-Text-Processing-and-Python/Assignment/) |
+| L5 | [Web scraping](L5-Web-Scraping/) | [Materials](L5-Web-Scraping/Materials/) | [In-Class](L5-Web-Scraping/In-Class/) | [Assignment](L5-Web-Scraping/Assignment/) |
+| L6 | [Spreadsheets](L6-Spreadsheets/) | [Materials](L6-Spreadsheets/Materials/) | [In-Class](L6-Spreadsheets/In-Class/) | - |
+| L7 | [Flask](L7-Flask/) | [Materials](L7-Flask/Materials/) | [In-Class](L7-Flask/In-Class/) | - |
+| L8 | [Data analysis](L8-Data-Analysis/) | [Materials](L8-Data-Analysis/Materials/) | [In-Class](L8-Data-Analysis/In-Class/) | [Assignment](L8-Data-Analysis/Assignment/) |
+| L9 | [Data visualization](L9-Data-Visualization/) | [Materials](L9-Data-Visualization/Materials/) | - | - |
+| L10 | [Flask ORM](L10-Flask-ORM/) | [Materials](L10-Flask-ORM/Materials/) | [In-Class](L10-Flask-ORM/In-Class/) | - |
+| L11 | [LaTeX and Make](L11-LaTeX-and-Make/) | [Materials](L11-LaTeX-and-Make/Materials/) | [In-Class](L11-LaTeX-and-Make/In-Class/) | - |
+| L12 | [Agentic AI](L12-Agentic-AI/) | [Materials](L12-Agentic-AI/Materials/) | [In-Class](L12-Agentic-AI/In-Class/) | - |
 
-## In-class work
+Each lecture has its own `L<number>-<topic>` folder. Inside it:
 
-| Topic | Folder |
-| --- | --- |
-| Shell scripting | [Shell-Scripting](In-Class/Shell-Scripting/) |
-| Web scraping | [Web-Scraping](In-Class/Web-Scraping/) |
-| Spreadsheets | [Spreadsheets](In-Class/Spreadsheets/) |
-| Flask | [Flask](In-Class/Flask/) |
-| Data analysis | [Data-Analysis](In-Class/Data-Analysis/) |
-| Flask ORM | [Flask-ORM](In-Class/Flask-ORM/) |
-| LaTeX | [LaTeX](In-Class/LaTeX/) |
-| Agentic AI | [Agentic-AI](In-Class/Agentic-AI/) |
+- `In-Class/` contains the in-class exercises and submitted work.
+- `Assignment/` contains the corresponding homework and its instructions.
+- `Materials/` contains lecture slides, examples, notebooks, and datasets.
 
-Each activity has its own folder. `Submission/` contains the submitted work;
-`Instructions.md` and `Materials/` contain the activity prompt and supporting
-files where provided.
-
-## Course materials
-
-[Materials](Materials/README.md) contains the lecture slides, example programs,
-notebooks, and datasets, with a separate folder for each resource.
-
-## Project
-
-The course project is **OpenCity Surat**, a civic-data dashboard.
-
-- [Intermediate project write-up](Projects/Intermediate-Submission/Submission/work.md)
-- [Final project requirements](Projects/Final-Submission/Instructions.md)
-- [OpenCity repository](https://github.com/QbitCloud/OpenCity)
+Only the folders relevant to that lecture are included. Activity prompts are in
+`Instructions.md` alongside the corresponding work.
 
 ## Requirements and run
 
-Requirements depend on the activity. Shell exercises use Bash and Unix command-line
+Requirements depend on the lecture. Shell exercises use Bash and Unix command-line
 tools. Python exercises use Python 3 and the packages imported by each script or
-notebook. Notebook activities can be opened in Jupyter; the spreadsheet examples
-use openpyxl, and the analysis notebooks use pandas and plotting libraries.
+notebook. Notebook activities can be opened in Jupyter; spreadsheet examples use
+openpyxl, while analysis notebooks use pandas and plotting libraries.
 
 Run scripts from their own activity directory so relative paths resolve correctly.
 For example:
 
 ```sh
-cd In-Class/Shell-Scripting/Submission
+cd L2-Shell-Scripting/In-Class
 bash analyze.sh
 ```
 
-Open `Assignments/01-Homepage/Submission/index.html` in a browser to view the homepage.
+Open `L1-Linux-Command-Line/Assignment/index.html` in a browser to view the homepage.
 For Flask examples, install the dependencies used by the chosen example, including
 Flask, Flask-WTF, WTForms, and Flask-SQLAlchemy where applicable, then run that
-example from its `Submission/` directory. LaTeX work requires a TeX installation.
+example from its own folder. LaTeX work requires a TeX installation.
 
-Dataset paths inside notebooks may need to be adjusted to the corresponding files
-under `Materials/` on your machine.
+Dataset paths inside notebooks may need to be adjusted to the files in the
+corresponding lecture's `Materials/` directory.
 
 ## Course reference
 
