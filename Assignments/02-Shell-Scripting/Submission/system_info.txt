@@ -1,0 +1,18 @@
+System Information Report
+Current date and time: Mon Aug 17 12:43:12 IST 2026
+Current logged-in user: parthsinhthakor
+Hostname ApexMacAirM5.local
+Current working directory: /Users/parthsinhthakor/IITB Workspace/CS699-SoftwareLab/Assignment2
+Available disk space: Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   460Gi    12Gi   377Gi     4%    459k  4.0G    0%   /
+devfs            199Ki   199Ki     0Bi   100%     690     0  100%   /dev
+/dev/disk3s6     460Gi    20Ki   377Gi     1%       0  4.0G    0%   /System/Volumes/VM
+/dev/disk3s2     460Gi   8.5Gi   377Gi     3%    1.6k  4.0G    0%   /System/Volumes/Preboot
+/dev/disk3s4     460Gi   3.4Mi   377Gi     1%      63  4.0G    0%   /System/Volumes/Update
+/dev/disk1s2     550Mi   6.0Mi   528Mi     2%       1  5.4M    0%   /System/Volumes/xarts
+/dev/disk1s1     550Mi   5.9Mi   528Mi     2%      38  5.4M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     550Mi   5.8Mi   528Mi     2%     902  5.4M    0%   /System/Volumes/Hardware
+/dev/disk3s5     460Gi    61Gi   377Gi    15%    715k  4.0G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+Available memory: 
+System uptime: 12:43  up 7 days,  1:31, 1 user, load averages: 1.27 1.29 1.29

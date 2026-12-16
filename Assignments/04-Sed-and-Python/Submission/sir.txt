@@ -1,0 +1,54 @@
+System Information Report
+Current Date and Time: Tue Sep  1 15:47:04 IST 2026
+Current Logged in User: parthsinhthakor
+Hostname: ApexCodeSpace.local
+Current Working Directory: /Users/parthsinhthakor/IITB Workspace/Assignment3 2
+Available Disk Space:
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   460Gi    12Gi   371Gi     4%    459k  3.9G    0%   /
+devfs            200Ki   200Ki     0Bi   100%     692     0  100%   /dev
+/dev/disk3s6     460Gi    20Ki   371Gi     1%       0  3.9G    0%   /System/Volumes/VM
+/dev/disk3s2     460Gi   8.5Gi   371Gi     3%    1.5k  3.9G    0%   /System/Volumes/Preboot
+/dev/disk3s4     460Gi   2.9Mi   371Gi     1%      64  3.9G    0%   /System/Volumes/Update
+/dev/disk1s2     550Mi   6.0Mi   528Mi     2%       1  5.4M    0%   /System/Volumes/xarts
+/dev/disk1s1     550Mi   5.9Mi   528Mi     2%      38  5.4M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     550Mi   5.8Mi   528Mi     2%     902  5.4M    0%   /System/Volumes/Hardware
+/dev/disk3s5     460Gi    68Gi   371Gi    16%    771k  3.9G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+Available Memory:
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                   209073.
+Pages active:                                 281447.
+Pages inactive:                               277995.
+Pages speculative:                              2959.
+Pages throttled:                                   0.
+Pages wired down:                             146967.
+Pages purgeable:                               15465.
+"Translation faults":                      487443225.
+Pages copy-on-write:                        14078616.
+Pages zero filled:                         567824788.
+Pages reactivated:                           6422373.
+Pages purged:                                5476748.
+File-backed pages:                            161553.
+Anonymous pages:                              400848.
+Pages stored in compressor:                   232153.
+Pages occupied by compressor:                  84736.
+Decompressions:                              1628758.
+Compressions:                                3728173.
+Pageins:                                     9962178.
+Pageouts:                                      38198.
+Swapins:                                           0.
+Swapouts:                                          0.
+Pages tagged:                                 120746.
+Pages tagged resident:                         86831.
+Pages tagged compressed:                       33915.
+Pages tag-storage:                             32768.
+Pages tag-storage holding tags:                 4494.
+Pages tag-storage free:                         3977.
+Pages tag-storage non-tag pageable:            24216.
+Pages tag-storage non-tag wired:                  81.
+Bytes of compressed tags:                    4948224.
+Tagged compressions:                          219766.
+Tagged decompressions:                        159764.
+System Uptime:
+15:47  up 12 days,  2:15, 1 user, load averages: 1.20 1.32 1.54

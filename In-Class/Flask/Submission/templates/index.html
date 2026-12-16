@@ -1,0 +1,25 @@
+<h1>Student List</h1>
+<form method="GET">
+    <input type="text" name="search" value="{{ search_text }}" placeholder="Search by name">
+    <button type="submit">Search</button>
+</form>
+<a href="{{ url_for('add_student') }}">Add new student</a>
+<ul>
+    {% for student in students %}
+        <li>
+            {{ student.name }} - {{ student.course }} - {{ student.marks }}
+
+            <a href="{{ url_for('edit_student', id=loop.index0) }}">
+                Edit
+            </a>
+
+            <form method="POST"
+                  action="{{ url_for('delete_student', id=loop.index0) }}"
+                  style="display:inline;">
+                <button type="submit">Delete</button>
+            </form>
+        </li>
+    {% else %}
+        <li>No students found.</li>
+    {% endfor %}
+</ul>

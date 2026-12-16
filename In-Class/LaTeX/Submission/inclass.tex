@@ -1,0 +1,76 @@
+\documentclass[11pt]{article}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{float}
+
+\title{Inclass Submission}
+\author{26M0796}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+This is a short demonstration of different features available in \LaTeX.
+
+\subsection{Text Formatting}
+
+This is \textbf{bold text}, \textit{italic text},
+\underline{underlined text}, and \texttt{typewriter text}.
+
+{\small This is small text.}
+
+{\Large This is large text.}
+
+\paragraph{Paragraph Example}
+This is an example of a paragraph created using the paragraph command.
+
+\section{Lists}
+
+\subsection{Itemized List}
+\begin{itemize}
+    \item Computer Architecture
+    \item Operating Systems
+    \item Computer Networks
+\end{itemize}
+
+\subsection{Enumerated List}
+\begin{enumerate}
+    \item First step
+    \item Second step
+    \item Third step
+\end{enumerate}
+
+\subsection{Description List}
+\begin{description}
+    \item[CPU] Central Processing Unit
+    \item[RAM] Random Access Memory
+\end{description}
+
+\section{Mathematical Equations}
+
+A matrix equation:
+\[
+A =
+\begin{bmatrix}
+1 & 2 \\
+3 & 4
+\end{bmatrix},
+\qquad
+\det(A) = (1)(4)-(2)(3)=-2
+\]
+
+\section{Float Package Example}
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|}
+\hline
+Course & Marks \\ \hline
+ACA & 85 \\ 
+OS & 90 \\ \hline
+\end{tabular}
+\end{table}
+
+\end{document}

@@ -1,0 +1,20 @@
+# Local files and Python environments
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+# Generated LaTeX files
+*.aux
+*.log
+*.out
+*.toc
+# Local databases
+*.db
+*.sqlite
+*.sqlite3

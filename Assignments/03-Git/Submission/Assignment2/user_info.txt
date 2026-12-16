@@ -1,0 +1,17 @@
+User Login Report
+All users currently logged in: parthsinhthakor
+Login time of each user: parthsinhthakor Aug 10
+Number of logged-in users:        1
+user parthsin logged in
+The last 10 user logins: parthsinhthakor ttys000                         Mon Aug 17 15:04 - 15:04  (00:00)
+parthsinhthakor ttys000                         Sat Aug 15 12:15 - 12:15  (00:00)
+parthsinhthakor ttys000                         Fri Aug 14 03:00 - 03:00  (00:00)
+parthsinhthakor ttys000                         Wed Aug 12 14:59 - 14:59  (00:00)
+parthsinhthakor ttys000                         Wed Aug 12 14:10 - 14:10  (00:00)
+parthsinhthakor ttys000                         Wed Aug 12 13:56 - 13:56  (00:00)
+parthsinhthakor ttys000                         Tue Aug 11 21:13 - 21:13  (00:00)
+parthsinhthakor ttys000                         Tue Aug 11 09:56 - 09:56  (00:00)
+parthsinhthakor ttys000                         Mon Aug 10 22:09 - 22:09  (00:00)
+parthsinhthakor console                         Mon Aug 10 11:12   still logged in
+Number of unique users who logged in:        1
+The most recent logins: parthsinhthakor ttys000                         Mon Aug 17 15:04 - 15:04  (00:00)

@@ -1,0 +1,50 @@
+,company_name,Industry,Revenue (USD Billions),Growth,Profit (USD Billions),No of Employees,Country
+0,Amazon,Retail,716.0,Increase,79.9,1576000, United States
+1,Walmart,Retail,713.0,Increase,21.8,2100000, United States
+2,State Grid Corporation of China,Electricity,545.0,Increase,9.2,1361423, China
+3,Saudi Aramco,Oil and gas,480.0,Decrease,106.0,73311, Saudi Arabia
+4,China National Petroleum Corporation,Oil and gas,476.0,Decrease,25.2,1026301, China
+5,China Petrochemical Corporation,Oil and gas,429.0,Increase,9.3,513434, China
+6,Apple,Information technology,416.0,Increase,112.0,166000, United States
+7,Alphabet,Information technology,402.0,Increase,132.0,190820, United States
+8,UnitedHealth Group,Healthcare,400.0,Increase,14.4,400000, United States
+9,Berkshire Hathaway,Financials,371.0,Increase,88.9,392400, United States
+10,CVS Health,Healthcare,357.0,Increase,8.3,259500, United States
+11,Volkswagen Group,Automotive,348.0,Increase,17.9,684025, Germany
+12,ExxonMobil,Oil and gas,344.0,Increase,36.0,61500, United States
+13,Vitol,Commodities,331.0,Decrease,13.0,1560, Switzerland
+14,Shell,Oil and gas,323.0,Decrease,19.3,103000, United Kingdom
+15,China State Construction Engineering,Construction,320.0,Increase,4.2,382894, China
+16,Toyota,Automotive,312.0,Decrease,34.2,380793, Japan
+17,McKesson,Healthcare,308.0,Increase,3.0,48000, United States
+18,Microsoft,Information technology,281.0,Increase,101.0,228000, United States
+19,Cencora,Healthcare,262.0,Increase,1.7,44000, United States
+20,Trafigura,Commodities,244.0,Decrease,7.3,12479, Singapore
+21,Costco,Retail,242.0,Increase,6.2,316000, United States
+22,JPMorgan Chase,Financials,239.0,Increase,49.5,309926, United States
+23,Industrial and Commercial Bank of China,Financials,222.0,Increase,51.4,419252, China
+25,TotalEnergies,Oil and gas,218.0,Decrease,21.3,102579, France
+26,Glencore,Commodities,217.0,Decrease,4.2,83426, Switzerland
+27,Nvidia,Semiconductors,215.0,Increase,120.0,36000, United States
+28,BP,Oil and gas,213.0,Decrease,15.2,79400, United Kingdom
+29,Cardinal Health,Healthcare,205.0,Increase,0.26,47520, United States
+30,Stellantis,Automotive,204.0,Increase,20.1,258275, Netherlands
+31,Chevron,Oil and gas,200.0,Decrease,21.3,45600, United States
+32,China Construction Bank,Financials,199.0,Decrease,46.9,376871, China
+33,Samsung Electronics,Electronics,198.0,Decrease,11.0,267860, South Korea
+34,Foxconn,Electronics,197.0,Decrease,4.5,621393, Taiwan
+35,Cigna,Healthcare,195.0,Increase,5.1,71413, United States
+36,Agricultural Bank of China,Financials,192.0,Increase,38.0,451003, China
+37,China Railway Engineering Corporation,Construction,178.0,Increase,2.1,314149, China
+38,Cargill,Conglomerate,177.0,Increase,17.6,160000, United States
+39,Ford Motor Company,Automotive,176.0,Increase,4.3,177000, United States
+40,Bank of China,Financials,172.0,Increase,32.7,306931, China
+41,Bank of America,Financials,171.0,Increase,26.5,212985, United States
+42,General Motors,Automotive,171.0,Increase,10.1,163000, United States
+43,Elevance Health,Healthcare,171.0,Increase,5.9,104900, United States
+44,BMW Group,Automotive,168.0,Increase,12.2,154950, Germany
+45,Mercedes-Benz Group,Automotive,165.0,Decrease,15.4,166056, Germany
+46,Meta Platforms,Social media,164.0,Increase,62.3,78450, United States
+47,China Railway Construction Corporation,Construction,160.0,Increase,1.7,336433, China
+48,Baowu,Steel,157.0,Decrease,2.4,258697, China
+49,Citigroup,Financials,156.0,Increase,9.2,237925, United States
